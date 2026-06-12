@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Surprise ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background: linear-gradient(120deg,#ff9a9e,#fad0c4,#fad0c4);
+    color:white;
+    text-align:center;
+}
+
+/* HEADER */
+.header{
+    padding:40px 20px;
+}
+
+.header h1{
+    font-size:40px;
+    animation: fadeIn 2s ease-in-out;
+}
+
+.header p{
+    margin-top:10px;
+}
+
+/* BUTTON */
+button{
+    padding:12px 25px;
+    margin-top:20px;
+    border:none;
+    border-radius:25px;
+    background:#ff4d6d;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.1);
+}
+
+/* SECRET BOX */
+#secret{
+    display:none;
+    margin-top:20px;
+    background:white;
+    color:black;
+    padding:20px;
+    border-radius:15px;
+    width:80%;
+    margin-left:auto;
+    margin-right:auto;
+    animation: fadeIn 1s;
+}
+
+/* PHOTO SECTION */
+.gallery{
+    margin-top:40px;
+    padding:20px;
+}
+
+.gallery h2{
+    margin-bottom:20px;
+}
+
+.photos{
+    display:flex;
+    overflow-x:auto;
+    gap:15px;
+    padding:10px;
+}
+
+.photos img{
+    width:200px;
+    height:200px;
+    border-radius:15px;
+    object-fit:cover;
+    transition:0.3s;
+}
+
+.photos img:hover{
+    transform:scale(1.1);
+}
+
+/* ANIMATION */
+@keyframes fadeIn{
+    from{opacity:0;}
+    to{opacity:1;}
+}
+
+footer{
+    margin:30px;
+    opacity:0.7;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+    <h1>Hey ❤️</h1>
+    <p>I made something special for you...</p>
+
+    <button onclick="openSecret()">Open Surprise 🎁</button>
+
+    <div id="secret">
+        <h2>💖 Secret Message</h2>
+        <p>
+            You are special in my life 💕<br>
+            Every moment with you is a memory ✨<br>
+            Stay happy always 😊
+        </p>
+    </div>
+</div>
+
+<div class="gallery">
+    <h2>📸 Memories</h2>
+
+    <div class="photos">
+        <img src="https://picsum.photos/200/200?1">
+        <img src="https://picsum.photos/200/200?2">
+        <img src="https://picsum.photos/200/200?3">
+        <img src="https://picsum.photos/200/200?4">
+        <img src="https://picsum.photos/200/200?5">
+    </div>
+</div>
+
+<footer>
+Made with ❤️ by You
+</footer>
+
+<script>
+function openSecret(){
+    document.getElementById("secret").style.display = "block";
+}
+</script>
+
+</body>
+</html>
